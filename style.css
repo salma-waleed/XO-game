@@ -1,0 +1,85 @@
+:root{
+    --main-color : rgb(145, 238, 176);
+    --background-color : rgb(104, 192, 134);
+    --txtColor : rgb(3, 37, 15);
+    --hover-color : rgba(60, 109, 69, 0.534);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    color: var(--txtColor);
+}
+
+body{
+    background-color: var(--main-color);
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.top{
+    background-color: var(--background-color);
+    padding: 20px;
+    width: 70%;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.cells{
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(3 ,  1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+.cells p{
+    background-color: var(--background-color);
+    padding: 20px;
+    font-size: 35px;
+    font-weight: 700;
+    border-radius: 10px;
+    min-height: 80px;
+    transition: 0.3s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cells p:hover{
+    background-color: var(--hover-color);
+}
+
+.bot{
+
+    margin-top: 10px;
+}
+
+.bot .restart{
+    padding: 15px;
+    border: none;
+    outline: none;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: var(--hover-color);
+    color: var(--txtColor);
+    border-radius: 3px;
+    transition: 0.3s;
+    display: none;
+}
+
+.restart:hover{
+    background-color: var(--background-color);
+}
